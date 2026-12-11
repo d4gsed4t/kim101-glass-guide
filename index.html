@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#020305" />
+  <meta name="color-scheme" content="dark" />
+  <title>Why Doesn't Your Phone Screen Shatter? — ETÜ KIM101</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23020305'/%3E%3Crect x='15' y='10' width='34' height='44' rx='6' fill='none' stroke='%23FFA138' stroke-width='3.5'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%2358E884'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#cinema" class="brand" data-beat-jump="0">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>ETÜ · KIM101</span>
+      </a>
+
+      <nav class="chap-nav" aria-label="Film chapters">
+        <a href="#cinema" class="nav-link is-active" data-beat-jump="0">01 Surface</a>
+        <a href="#cinema" class="nav-link" data-beat-jump="2">02 Ions</a>
+        <a href="#cinema" class="nav-link" data-beat-jump="5">03 Armor</a>
+        <a href="#cinema" class="nav-link" data-beat-jump="7">04 UTG</a>
+        <a href="#details" class="nav-link nav-refs">Refs</a>
+      </nav>
+
+      <div class="mobile-status">
+        <span id="chapter-indicator" class="chapter-indicator">01 / 08 · SURFACE</span>
+        <a href="#details" class="mobile-refs-link">Refs ↓</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="cinema" class="cinema" aria-label="Ion-exchanged glass guided film">
+      <div class="video-stage">
+        <div id="video-camera" class="video-camera">
+          <video
+            id="film-video"
+            class="video-frame"
+            src="assets/video/glass-film.mp4"
+            poster="assets/video/poster.webp"
+            muted
+            playsinline
+            preload="auto"
+          ></video>
+        </div>
+        <div class="stage-vignette" aria-hidden="true"></div>
+      </div>
+
+      <div class="beats" aria-live="polite">
+        <!-- BEAT 0: HERO -->
+        <article class="beat beat-hero is-active" data-beat="0">
+          <div class="beat-top">
+            <p class="eyebrow">ETÜ · KIM101 · ION-EXCHANGED COVER GLASS</p>
+            <h1>Why Doesn't Your Phone Screen <em>Shatter?</em></h1>
+          </div>
+          <div class="beat-bottom">
+            <p class="lead">
+              Silica's covalent <span class="chem">Si–O</span> bonds are strong — yet one microscopic surface flaw snaps ordinary glass <em>(Griffith, 1921)</em>.
+            </p>
+          </div>
+        </article>
+
+        <!-- BEAT 1: MOLTEN KNO3 BATH -->
+        <article class="beat beat-upper" data-beat="1">
+          <p class="mono-tag">01 · MOLTEN KNO₃ BATH · 400–430 °C (&lt; T<sub>g</sub>)</p>
+          <h2>Heat Without <em>Softening.</em></h2>
+          <p class="sub">
+            Below the glass transition temperature <em>T<sub>g</sub></em>, the silica network stays rigid while ions mobilize.
+          </p>
+        </article>
+
+        <!-- BEAT 2: ALKALI ION EXCHANGE -->
+        <article class="beat beat-upper" data-beat="2">
+          <p class="mono-tag">02 · ALKALI ION EXCHANGE</p>
+          <div class="ion-pair" role="text">
+            <span class="ion-side"><strong class="c-na">102 pm</strong> <span class="ion-lbl">Na⁺ leaves</span></span>
+            <span class="ion-arrow" aria-hidden="true">→</span>
+            <span class="ion-side"><strong class="c-k">138 pm</strong> <span class="ion-lbl">K⁺ crowds in</span></span>
+          </div>
+          <p class="sub">
+            +35% wider radius · ≈ 2.5× ionic volume forced into rigid surface sites.
+          </p>
+        </article>
+
+        <!-- BEAT 3: LOCKED COMPRESSION SKIN -->
+        <article class="beat beat-upper" data-beat="3">
+          <p class="mono-tag">03 · LOCKED COMPRESSION SKIN</p>
+          <p class="eq-line">
+            <span><span class="c-na">Na⁺</span><small>(glass)</small> + <span class="c-k">K⁺</span><small>(molten KNO₃)</small></span>
+            <span class="eq-arrow">⇌</span>
+            <span><span class="c-k">K⁺</span><small>(glass)</small> + <span class="c-na">Na⁺</span><small>(molten KNO₃)</small></span>
+          </p>
+          <p class="metrics-inline">
+            <span><strong class="c-k">600–900+ MPa</strong> Surface Compression</span>
+            <span class="dot-sep" aria-hidden="true">·</span>
+            <span><strong class="c-cyan">30–50 µm</strong> Depth of Layer (DOL)</span>
+          </p>
+        </article>
+
+        <!-- BEAT 4: PHOTOELASTIC STRESS FIELD -->
+        <article class="beat beat-upper" data-beat="4">
+          <p class="mono-tag">04 · PHOTOELASTIC STRESS FIELD</p>
+          <h2>Invisible Armor, <em>Revealed.</em></h2>
+          <p class="sub">
+            Crossed polarizers expose the <strong class="c-k">600–900+ MPa</strong> compressive skin (CS) balanced by mild core tension (CT).
+          </p>
+        </article>
+
+        <!-- BEAT 5: CRACK ARREST & LIMITS -->
+        <article class="beat beat-upper" data-beat="5">
+          <p class="mono-tag">05 · CRACK ARREST &amp; LIMITS</p>
+          <h2>Pinched <em>Shut.</em></h2>
+          <p class="sub">
+            Surface compression holds micro-flaws closed. Quartz dust (Mohs 7) can scratch glass, while flaws deeper than the <strong class="c-cyan">30–50 µm</strong> DOL breach core tension.
+          </p>
+        </article>
+
+        <!-- BEAT 6: NEXT-GENERATION GLASS -->
+        <article class="beat beat-upper" data-beat="6">
+          <p class="mono-tag">06 · NEXT-GENERATION GLASS</p>
+          <h2>Double Exchange. <em>Nanocrystals.</em></h2>
+          <p class="sub">
+            D-IOX (<span class="chem">Li⁺/Na⁺</span> then <span class="chem">Na⁺/K⁺</span>) and sub-wavelength glass-ceramic crystals tailor both depth and toughness.
+          </p>
+        </article>
+
+        <!-- BEAT 7: UTG FINALE (LOWER BAND CLEAR OF DOCK & ARCH CREST) -->
+        <article class="beat beat-lower" data-beat="7">
+          <p class="mono-tag">07 · 30–100 <span class="unit-keep">µm</span> ULTRA-THIN GLASS</p>
+          <h2>Chemistry — Not Thickness — <em>Protects.</em></h2>
+          <p class="sub">
+            Scroll down for technical comparison, milestones, and 8 verified references.
+          </p>
+        </article>
+      </div>
+
+      <div class="player-dock" role="region" aria-label="Film playback controls">
+        <div class="seg-track" role="tablist" aria-label="Film chapters timeline">
+          <button type="button" class="seg-btn" data-seg="0" aria-label="Chapter 1: Surface Flaw"><span class="seg-fill"></span></button>
+          <button type="button" class="seg-btn" data-seg="1" aria-label="Chapter 2: Molten KNO3 Bath"><span class="seg-fill"></span></button>
+          <button type="button" class="seg-btn" data-seg="2" aria-label="Chapter 3: Alkali Ion Exchange"><span class="seg-fill"></span></button>
+          <button type="button" class="seg-btn" data-seg="3" aria-label="Chapter 4: Compression Skin"><span class="seg-fill"></span></button>
+          <button type="button" class="seg-btn" data-seg="4" aria-label="Chapter 5: Photoelastic Polariscope"><span class="seg-fill"></span></button>
+          <button type="button" class="seg-btn" data-seg="5" aria-label="Chapter 6: Crack Arrest"><span class="seg-fill"></span></button>
+          <button type="button" class="seg-btn" data-seg="6" aria-label="Chapter 7: Next-Gen Glass"><span class="seg-fill"></span></button>
+          <button type="button" class="seg-btn" data-seg="7" aria-label="Chapter 8: Foldable UTG"><span class="seg-fill"></span></button>
+        </div>
+
+        <div class="dock-row">
+          <div class="dock-controls">
+            <button type="button" id="btn-prev" class="dock-btn dock-icon" aria-label="Previous scene">‹</button>
+            <button type="button" id="btn-toggle" class="dock-btn dock-toggle" aria-pressed="false">Pause</button>
+            <button type="button" id="btn-next" class="dock-btn dock-icon" aria-label="Next scene">›</button>
+          </div>
+
+          <span id="dock-status" class="dock-status">01 / 08 · SURFACE FLAW</span>
+
+          <a href="#details" class="dock-refs">Specs &amp; 8 Refs ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="details" class="details" aria-label="Technical comparison, milestones, and verified literature">
+      <div class="details-inner">
+        <div class="details-block">
+          <p class="section-eyebrow">01 · TECHNICAL COMPARISON</p>
+          <h3 class="section-title">Soda-Lime vs. Ion-Exchanged Cover Glass</h3>
+
+          <div class="spec-table" role="table" aria-label="Glass property comparison">
+            <div class="spec-row spec-head" role="row">
+              <span role="columnheader">Property</span>
+              <span role="columnheader">Soda-Lime</span>
+              <span role="columnheader">Ion-Exchanged Cover Glass</span>
+            </div>
+            <div class="spec-row" role="row">
+              <span role="cell" class="spec-prop">Matrix</span>
+              <span role="cell" class="spec-std">SiO₂–Na₂O–CaO</span>
+              <span role="cell" class="spec-iox">SiO₂–Al₂O₃–Na₂O</span>
+            </div>
+            <div class="spec-row" role="row">
+              <span role="cell" class="spec-prop">Process</span>
+              <span role="cell" class="spec-std">Annealed (no exchange)</span>
+              <span role="cell" class="spec-iox">Molten KNO₃ · 400–430 °C</span>
+            </div>
+            <div class="spec-row" role="row">
+              <span role="cell" class="spec-prop">Surface Compression (CS)</span>
+              <span role="cell" class="spec-std">≈ 0 MPa</span>
+              <span role="cell" class="spec-iox c-k">600–900+ MPa</span>
+            </div>
+            <div class="spec-row" role="row">
+              <span role="cell" class="spec-prop">Depth of Layer (DOL)</span>
+              <span role="cell" class="spec-std">0 µm</span>
+              <span role="cell" class="spec-iox c-cyan">30–50 µm</span>
+            </div>
+            <div class="spec-row" role="row">
+              <span role="cell" class="spec-prop">Flaw Behavior</span>
+              <span role="cell" class="spec-std">Flaws grow &amp; shatter</span>
+              <span role="cell" class="spec-iox">Surface CS pinches shut</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="details-block">
+          <p class="section-eyebrow">02 · MILESTONES &amp; NEXT-GEN ROADMAP</p>
+          <div class="milestones-grid">
+            <div class="milestone-item">
+              <span class="ms-year">1962 · Kistler</span>
+              <p>First systematic chemical ion-exchange stress analysis in glass.</p>
+            </div>
+            <div class="milestone-item">
+              <span class="ms-year">1960s · Chemcor</span>
+              <p>Corning's early industrial alkali ion-exchange glass armor.</p>
+            </div>
+            <div class="milestone-item">
+              <span class="ms-year">2007 · Gorilla Glass</span>
+              <p>First-generation aluminosilicate smartphone cover glass breakthrough.</p>
+            </div>
+            <div class="milestone-item">
+              <span class="ms-year">Today · D-IOX &amp; UTG</span>
+              <p>Two-step Li⁺/Na⁺ + Na⁺/K⁺ exchange and 30–100 µm foldable screens.</p>
+            </div>
+          </div>
+
+          <p class="lab-footage-links">
+            <span>High-speed lab footage references:</span>
+            <a href="https://www.youtube.com/watch?v=xe-f4gokRBs" target="_blank" rel="noopener noreferrer">Prince Rupert's Drop (130,000 fps) ↗</a>
+            <span class="dot-sep" aria-hidden="true">·</span>
+            <a href="https://www.youtube.com/watch?v=rp9Ehqb_dGo" target="_blank" rel="noopener noreferrer">Gorilla Glass Victus Drop &amp; Mohs Test ↗</a>
+          </p>
+        </div>
+
+        <div class="details-block">
+          <p class="section-eyebrow">03 · VERIFIED LITERATURE (8/8)</p>
+          <ol class="refs-grid">
+            <li>Chang, R. (2010). <em>Chemistry</em> (10th ed., Sec. 8.3: Periodic Variation in Physical Properties, pp. 333–335). McGraw-Hill.</li>
+            <li>Griffith, A. A. (1921). The phenomena of rupture and flow in solids. <em>Phil. Trans. R. Soc. A</em>, 221, 163–198. <a href="https://doi.org/10.1098/rsta.1921.0006" target="_blank" rel="noopener noreferrer">DOI ↗</a></li>
+            <li>Kistler, S. S. (1962). Stresses in glass produced by nonuniform exchange of monovalent ions. <em>J. Am. Ceram. Soc.</em>, 45(2), 59–68. <a href="https://doi.org/10.1111/j.1151-2916.1962.tb11081.x" target="_blank" rel="noopener noreferrer">DOI ↗</a></li>
+            <li>Shannon, R. D. (1976). Revised effective ionic radii and systematic studies of interatomic distances in halides and chalcogenides. <em>Acta Cryst. A</em>, 32(5), 751–767. <a href="https://doi.org/10.1107/S0567739476001551" target="_blank" rel="noopener noreferrer">DOI ↗</a></li>
+            <li>Gy, R. (2008). Ion exchange for glass strengthening. <em>Mater. Sci. Eng. B</em>, 149(2), 159–165. <a href="https://doi.org/10.1016/j.mseb.2007.11.029" target="_blank" rel="noopener noreferrer">DOI ↗</a></li>
+            <li>Varshneya, A. K. (2010). Chemical strengthening of glass: Lessons learned and yet to be learned. <em>Int. J. Appl. Glass Sci.</em>, 1(2), 131–142. <a href="https://doi.org/10.1111/j.2041-1294.2010.00010.x" target="_blank" rel="noopener noreferrer">DOI ↗</a></li>
+            <li>Karlsson, S., Jonson, B., &amp; Stålhandske, C. (2010). The technology of chemical glass strengthening — a review. <em>Glass Technol. A</em>, 51(2), 41–54.</li>
+            <li>Zheng, W., Gao, Z., Huang, M., Zhang, H., Yuan, J., Tian, P., Peng, Z., &amp; Du, X. (2022). Chemical strengthening of lithium aluminosilicate glass-ceramic with different crystallinity. <em>J. Non-Cryst. Solids</em>, 598, 121940. <a href="https://doi.org/10.1016/j.jnoncrysol.2022.121940" target="_blank" rel="noopener noreferrer">DOI ↗</a></li>
+          </ol>
+        </div>
+
+        <footer class="colophon">
+          <p class="ai-disclosure">
+            <strong>AI Tools Used:</strong> Google Gemini, Anthropic Claude, and Google Flow (Veo 3) assisted with literature screening, scientific structuring, studio visual plates, transition cinematography, and guided-film playback code. All ionic radii, chemical equations, stress values, and DOIs were independently verified against peer-reviewed literature and Chang (2010).
+          </p>
+          <p class="team-line">
+            <span><strong>ETÜ KIM101 Group:</strong> Sedat Dağ (Group Leader) · Burak Çoban · Haticenur Atayeter · Ceren Deniz</span>
+            <span class="uni-line">Erzurum Technical University · KIM101 · Fall 2026</span>
+          </p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
